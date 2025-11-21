@@ -1,0 +1,6 @@
+paths:
+  data_root: "data"
+  raw_pdf_dir: "data/raw_pdf"
+  interim_text_dir: "data/interim_text"
+  processed_dir: "data/processed"
+  doc_index_path: "data/doc_index.csv"
